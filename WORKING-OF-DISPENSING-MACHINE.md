@@ -1,5 +1,6 @@
-# Working of dispensing machine 
+# WORKING OF DISPENSING MACHINE 
 ## Design
+Design;
 The basic design of a vending machine begins with the cabinet, the steel outer shell that holds all internal components and which determines the machine's overall size and shape. Inside the cabinet is a steel inner lining called the tank. The tank and the cabinet fit closely together, leaving enough room in-between for a layer of polyurethane foam insulation. In combination, the tank and the foam insulation help keep internal temperatures stable and protect products against temperature extremes outside the cabinet. Although all products and dispensing mechanisms are contained in the cabinet, in the strictest sense, they are actually installed within the tank.
 
 The outer surfaces of the cabinet are coated with an acrylic powder finish that is baked into place. Powder coatings enable the machine to withstand extreme temperatures, salt or sand, abuse by customers, and other conditions requiring high surface durability.
@@ -10,7 +11,7 @@ Some vending machines, especially cold drink vendors, have two doors. The intern
 
 Electronic components, such as coin and bill validators, test coins and scan dollar bills that have been inserted to ensure that the cash is genuine and in the proper amount. A panel of control buttons lets customers make their selections. These buttons are connected to the motor controls of the feeder stacks and trays, activating the rotors that release products to the bins. Change-makers hold quantities of coins and release the correct change after a selection has been made. More recent machines may also include card validators for accepting debit and credit cards, LCD panels with pricing details and machine status information, and speech chips that give transaction details to customers by voice.
 
-
+Design changes occur most frequently in the mechanisms for handling and dispensing the vast number of different types of bottles, cans, boxes, bags, and other packages available on the market. When 20 oz (592 ml) plastic soda bottles were first introduced to vending, they tended to jam in the machine. Designers had to re-work the way those bottles were stored in the machine and delivered to the customer. Constant changes in product packaging have ensured that designers must always look for practical and more efficient ways to vend products.
 
 
 
