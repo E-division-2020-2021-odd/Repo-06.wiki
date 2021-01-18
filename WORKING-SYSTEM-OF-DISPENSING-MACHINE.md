@@ -1,2 +1,2 @@
-# WORKING SYSTEM OF DISPENSING MACHINE
-![DISPENSING MACHINE](https://github.com/E-division-2020-2021-odd/Repo-06/commit/4bccf9b894ce1becf869a58c2d15cc970792d632) 
+[arduino automatic dispenser machine](https://youtu.be/Z5GADxTa1sA)# WORKING SYSTEM OF DISPENSING MACHINE
+![DISPENSIN[arduino autotic dispenser machine](https://youtu.be/Z5GADxTa1sA)G MACHINE](https://github.com/E-division-2020-2021-odd/Repo-06/commit/4bccf9b894ce1becf869a58c2d15cc970792d632) 
