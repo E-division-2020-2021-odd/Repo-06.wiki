@@ -1,1 +1,0 @@
-![Automatic nut bolt dispenser](https://images.app.goo.gl/3sBNrvDe3J4xTP9dA)
