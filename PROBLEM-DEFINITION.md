@@ -3,7 +3,8 @@ Need statement : Designing automatic items dispensing machine
 
 Designers : Ramyashree, Kadesh, Aniruddha, Srishti.
 
-Client : Jyoyhi Gaded.
+Client : Jyothi
+Gaded.
 ## 3.1 Question and Answer 
 
 |Sl no. | Questions such as | Answers | This question helps the designer to |
