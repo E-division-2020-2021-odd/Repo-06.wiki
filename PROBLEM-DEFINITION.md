@@ -10,15 +10,13 @@ G.
 |Sl no. | Questions such as | Answers | This question helps the designer to |
 |-------|-------------------|---------|-------------------------------------|
 |1| What should be dispensed ? | Nuts | Identify the function|
-|2| What is the budget ? || Identify the objective|
-|3|  |   | Identify the constraint |
-|4| What should be the size of the machine ? | 1.5 * 1.5 * 2 feet | Identify the constraint |
-|5| What is the number of nuts to be dispensed at a time ? | 6 | Identify the constraint |
-|6| What should the machine display ? | No. of nuts dispensed and no. of nuts left | Identify the function|
-|7| What is the colour of the machine you prefer? | Any colour | Identify the objective | 
-|8| What is the power supply you prefer ? | | Identify the constraint | 
-|9| What are the different sizes of nuts to be dispensed ? | 2.5mm and 3.5 mm | Identify the function |
-
+|2| What is the budget ? |4030/-| Identify the constraint|
+|3| What should be the size of the machine ? | 1.5 * 1.5 * 2 feet | Identify the constraint|
+|4| What is the number of nuts to be dispensed at a time ? | 6 | Identify the constraint |
+|5| What should the machine display ? | No. of nuts dispensed| Identify the function|
+|6| What is the power supply you prefer ? | | Identify the constraint | 
+|7| What are the different sizes of nuts to be dispensed ? | 2.5mm and 3.5 mm | Identify the function |
+|8|
 ## 3.2 Basic Survey & Requriments:
 |S1 no. | Oberservation from surveys |Requirements|
 |-------|----------------------------|------------|
@@ -31,7 +29,7 @@ G.
 |S1 no. | Objectives |
 |-------|------------|
 |1|The machine should be automatic|
-|2|The machine can be any colour|
+|2|What should be the colour of the machine |
 |3|
 |4|
 |5|
