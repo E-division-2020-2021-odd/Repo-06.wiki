@@ -9,7 +9,7 @@ G.
 
 |Sl no. | Questions such as | Answers | This question helps the designer to |
 |-------|-------------------|---------|-------------------------------------|
-|1| What do you want the machine to dispense ? | Nuts | Identify the function|
+|1| What should be dispensed ? | Nuts | Identify the function|
 |2| Should the machine be automatic ? |It should be automatic | Identify the objective|
 |3| What is the budget ? |   | Identify the constraint |
 |4| What should be the size of the machine ? | 1.5 * 1.5 * 2 feet | Identify the constraint |
