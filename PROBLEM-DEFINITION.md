@@ -57,4 +57,4 @@ Design a automatic dispensing machine to dispense nuts, should have a display wh
 |2|The machine should dispense 6 nuts at a time|
 |3|The cost of machine should be less than 4030/-|    
 ### Problem definition of version of constraints:
-Design a automatic dispensing machine of size 1.5*1.5*2 feet such that it can dispense 6 nuts at a time. The machine should be built within the budget 4030
+Design a automatic dispensing machine of size 1.5*1.5*2 feet such that it can dispense 6 nuts at a time. The machine should be built within the budget 4030/-
