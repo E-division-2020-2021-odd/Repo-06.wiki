@@ -20,7 +20,7 @@ Client : Jyothi Ma'am
 |9| What are the different sizes of nuts to be dispensed ? | 2.5mm and 3.5 mm | Identify the function |
 |10| What should be the storage capacity ? | The machine should be able to store at least 50 nuts | Identify the objective | 
 |11| For how long the machine should work continuously ? | Minimum for 4 hours | Identify the objective |
-|12| Should the machine be user-friendly ? | Yes, the machine should be user friendly and safe to use | Identify the objective |
+|12| Should the machine be user-friendly ? | Yes, the machine should be user friendly | Identify the objective |
 ## Basic Survey & Requirements:
 |Sl no. | Observation from surveys |Requirements|
 |-------|----------------------------|------------|
@@ -35,12 +35,12 @@ Client : Jyothi Ma'am
 |1|The machine should be automatic|
 |2|The machine should be portable |
 |3| The machine should be able to store at least 50 nuts |
-|4| The machine should be user-friendly and safe to use |
+|4| The machine should be user-friendly |
 |5| The machine should work minimum for 4 hours continuously |
 ### Problem definition of version of objective:
 Design a portable automatic dispensing machine which can dispense nuts. The machine should be able to store at least 50 nuts and work minimum 4 hours continuously. It should be user-friendly.
 
-## Identifying clients Functions:
+## Identifying Functions:
 |S1 no. | Functions |
 |-------|-----------|
 |1|The machine should dispense nuts|
@@ -50,7 +50,7 @@ Design a portable automatic dispensing machine which can dispense nuts. The mach
 ### Problem definition of version of function:
 Design a automatic dispensing machine to dispense nuts, should have a display which shows the number of nuts dispensed and number of nuts left. The machine should identify and then dispense the nuts of size 2.5mm and 3.5mm.
 
-## Identifying clients Constraints:
+## Identify Constraints:
 |S1 no. | Constraints|
 |-------|-----------|
 |1|The machine should be of size 1.5*1.5*2feet|
