@@ -2,25 +2,25 @@
 
 *** 
  
-Hundereds of youtube vidoes exists showing the activity of an automatic item dispensing machine .Hence there are so many existing solutions to this project.
+## Hundreds of YouTube vidoes exist showing the activity of an automatic item dispensing machine .Hence there are so many existing solutions to this project.
     
-Few are listed below : 
+### Few are listed below : 
                           
 * https://youtu.be/PqITBW0O3FA                                                                                                           
 * https://youtu.be/HRMu3_bExe8?list=PLCaqnpbsDHQXb3sM58y4bAk1_Tz                                               
 * https://youtu.be/o6_yy8zve4U
      
 ### Some pictures of an automatic item dispensing machine 
-           
+          
+ ![automatic nuts dispensing machine](https://www.designtoolinc.com/vids/thumbs/PqITBW0O3FA.jpg)
+
 fig:[1]  
-
-![automatic nuts dispensing machine](https://www.designtoolinc.com/vids/thumbs/PqITBW0O3FA.jpg)
-
-fig:[2] 
 
 ![nuts dispensing machine ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFd3zn6al9fKdzhYWvJsywYDFVGh5LVxG-yg&usqp=CAU)
 
-Web pages related to an automatic item dispensing machine
+fig:[2] 
+
+### Web pages related to an automatic item dispensing machine
 
 ### Many DIY projects for an automatic item dispensing machine are available in below webpages:
 
@@ -29,9 +29,7 @@ Web pages related to an automatic item dispensing machine
 * https://www.arduino.cc/
 * https://www.wikipedia.org/
 
-[3]
-
-### Compomnents required for the projects 
+### Components required for the projects 
 1. Arduino mega 2560 + USB cable 
 1. IR sensor module 
 1. 60 OR 30 RPM geared motor 
@@ -41,18 +39,18 @@ Web pages related to an automatic item dispensing machine
 1. Wire stipper 
 1. Single strand wire packet 
 1. LED assorted colour 
-1. TOy servo SG90 
+1. Toy servo SG90 
 1. Stepper motor
-1. stepper motor driver module 
+1. Stepper motor driver module 
 1. Jumper wire 
 1. 12 volt 2 amp adapter 
 1. Resistor box 
 1. 7805IC
 1. Plastic box
 
-| sl no | Electric components used | sl no | Mechanical components used |
+| Sl no | Electric components used | Sl no | Mechanical components used |
 |-------|--------------------------|-------|----------------------------|
-|1|Arduion mega 2560 |1|60 to 30 RPM DC geared motor |
+|1|Arduino mega 2560 |1|60 to 30 RPM DC geared motor |
 |2|IR sensor module|2|Toy servo SG90|
 |3|2 Channel relay module|3|Stepper motor|
 4|Breadboard|4|Wire stipper |
@@ -61,7 +59,7 @@ Web pages related to an automatic item dispensing machine
 
 ### Cost estimation for the project 
 
-|Sl no| Components | Estimate price |
+|Sl no| Components | Estimated price |
 |-----|------------|----------------|
 |1|Arduino mega 2560 + USB cable | 800|
 |2|IR sensor | 120|
@@ -75,7 +73,7 @@ Web pages related to an automatic item dispensing machine
 |10|Toy servo SG90|150|
 |11|Stepper motor |200|
 |12|Stepper motor drive module|260|
-|13|JUmper wire |80|
+|13|Jumper wire |80|
 |14|12 volt 2 amp adapter|250|
 |15|7805IC|130|
 |16|Resistor box|150|
