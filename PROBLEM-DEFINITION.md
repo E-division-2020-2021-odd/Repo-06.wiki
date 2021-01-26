@@ -13,7 +13,7 @@ Client : Jyothi Ma'am
 |2| Should the machine be automatic ? | Yes | Identify the objective | 
 |3| What is the budget ? |4030/-| Identify the constraint|
 |4| Should the machine be portable or mounted ? | The machine should be portable | Identify the objective | 
-|5| What should be the size of the machine ? | 1.5 * 1.5 * 2 feet | Identify the constraint|
+|5| What should be the size of the machine? | 1.5 * 1.5 * 2 feet | Identify the constraint|
 |6| What is the number of nuts to be dispensed at a time ? | 6 | Identify the constraint |
 |7| What should the machine display ? | No. of nuts dispensed and no. of nuts left| Identify the function|
 |8|What should the machine identify ? | Size of the nuts | Identify the function |
