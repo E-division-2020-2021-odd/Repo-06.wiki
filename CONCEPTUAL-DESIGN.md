@@ -1,0 +1,1 @@
+![Function tree](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/Function%20tree%20-%20Microsoft%20Word%2028-01-2021%2010_56_06%20(2).png)
