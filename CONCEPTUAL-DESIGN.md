@@ -1,1 +1,2 @@
 ![Function tree](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/Function%20tree%20-%20Microsoft%20Word%2028-01-2021%2010_56_06%20(2).png)
+![Clustering unit](https://github.com/E-division-2020-2021-odd/Repo-06/commit/76a14ebdbc17ecbac5e44494c18e4824a3b5e8cc)
