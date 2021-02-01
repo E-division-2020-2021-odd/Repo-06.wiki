@@ -1,8 +1,8 @@
-# PROJECT ON MAKING AN AUTOMATIC ITEM DISPENSING MACHINE 
+# PROJECT ON MAKING AN AUTOMATIC BOLT DISPENSING MACHINE 
 
 *** 
  
-## Hundreds of YouTube vidoes exist showing the activity of an automatic item dispensing machine .Hence there are so many existing solutions to this project.
+## Hundreds of YouTube vidoes exist showing the activity of an automatic bolts dispensing machine .Hence there are so many existing solutions to this project.
     
 ### Few are listed below : 
                           
@@ -12,19 +12,18 @@
      
 ### Some pictures of an automatic item dispensing machine 
           
- ![automatic nuts dispensing machine](https://www.designtoolinc.com/vids/thumbs/PqITBW0O3FA.jpg)
+ ![automatic bolts dispensing machine](https://www.designtoolinc.com/vids/thumbs/PqITBW0O3FA.jpg)
 
 fig:[1]  
 
-![nuts dispensing machine ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFd3zn6al9fKdzhYWvJsywYDFVGh5LVxG-yg&usqp=CAU)
+![bolts dispensing machine ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFd3zn6al9fKdzhYWvJsywYDFVGh5LVxG-yg&usqp=CAU)
 
 fig:[2] 
 
-### Web pages related to an automatic item dispensing machine
+### Web pages related to an automatic bolts dispensing machine
 
-### Many DIY projects for an automatic item dispensing machine are available in below webpages:
+### Many DIY projects for an automatic bolt dispensing machine are available in below webpages:
 
-* https://howtomechatronics.com/
 * https://youtube.com/
 * https://www.arduino.cc/
 * https://www.wikipedia.org/
