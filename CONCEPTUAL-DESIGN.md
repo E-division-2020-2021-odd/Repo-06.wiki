@@ -15,7 +15,7 @@
 |---------|--------|--------|--------|--------|
 |Display| LED | LCD | OLED | Plasma display |
 |Storing| Conical storage |Spherical |Cylindrical|Cubical|
-|Indication|Buzzer|Sound|LED|LCD|
-|Sensing Bolt|Ultrasonic sensor|IR sensor|Intruding panels|Accelerometer|
+|Indication|Buzzer|Sound|LED|beep|
+|Sensing Bolt|Photoelectric sensor|IR sensor|Intruding panels||
 |Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal positions|
 |Collecting|Spherical|Hemispherical|Conical|cuboid box|
