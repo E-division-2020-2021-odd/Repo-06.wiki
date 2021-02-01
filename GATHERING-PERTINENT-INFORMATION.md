@@ -24,7 +24,6 @@ fig:[2]
 
 ### Many DIY projects for an automatic bolt dispensing machine are available in below webpages:
 
-* https://youtube.com/
 * https://www.arduino.cc/
 * https://www.wikipedia.org/
 
