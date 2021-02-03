@@ -13,8 +13,8 @@
 
 |Functions| Mean-1 | Mean-2 | Mean-3 | Mean-4 |
 |---------|--------|--------|--------|--------|
-|Display| LED | LCD | OLED | Plasma display |
-|Storing| Conical storage |Spherical |Cylindrical|Cubical|
+|Display| LED | Smart notification |Mobile notification|Laptop notification|
+|Dispensing|Conveyer belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|beep|
 |Sensing Bolt|Photoelectric sensor|IR sensor|||
 |Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal positions|
