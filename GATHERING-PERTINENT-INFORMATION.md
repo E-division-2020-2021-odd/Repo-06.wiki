@@ -24,8 +24,8 @@ fig:[2]
 
 ### Many DIY projects for an automatic bolt dispensing machine are available in below webpages:
 
-* https://www.arduino.cc/
-* https://www.wikipedia.org/
+* https://youtu.be/lxbpT10cqws
+* https://youtu.be/Z5GADxTa1sA
 
 ### Components required for the projects 
 1. Arduino mega 2560 + USB cable 
