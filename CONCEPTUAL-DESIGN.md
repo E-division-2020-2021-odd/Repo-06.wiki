@@ -16,6 +16,6 @@
 |Display| LED | Smart notification |Mobile notification|Laptop notification|
 |Dispensing|Conveyer belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|beep|
-|Sensing Bolt|Photoelectric sensor|IR sensor|||
+|Sensing Bolt|Photoelectric sensor|IR sensor|Proximity sensor||
 |Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal positions|
 |Collecting|Spherical|Hemispherical|Conical|cuboid box|
