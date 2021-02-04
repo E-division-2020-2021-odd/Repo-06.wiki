@@ -13,7 +13,7 @@
 
 |Functions| Mean-1 | Mean-2 | Mean-3 | Mean-4 |
 |---------|--------|--------|--------|--------|
-|Display| LED | Smart notification |Mobile notification|Laptop notification|
+|Display| LED![LED display .....](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/single-line-led-display.png) | Smart notification |Mobile notification|Laptop notification|
 |Dispensing|Conveyer belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|beep|
 |Sensing Bolt|Photoelectric sensor|IR sensor|Proximity sensor||
