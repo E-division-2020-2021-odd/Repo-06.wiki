@@ -17,7 +17,7 @@
 |Dispensing|Conveyor belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|Beep|
 |Sensing Bolt|Photoelectric sensor|IR sensor|Proximity sensor||
-|Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal positions|
+|Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal movement|
 |Collecting|Spherical|Hemispherical|Conical|Cuboid box|
 
 
