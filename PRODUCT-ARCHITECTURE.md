@@ -2,7 +2,7 @@
 1. Safety
 1. Storage Capacity
 1. Cost
-1. Poratble
+1. Portable
 1. User friendly
 
 ## Assigning weights to the objectives:
