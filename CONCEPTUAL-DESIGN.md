@@ -17,3 +17,6 @@ Design 2 :
 Design 3:
 ![Design 3](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/My%20Doc%20-%20128075%20(2).pdf%20-%20Google%20Chrome%2006-02-2021%2011.16.02%20AM.png)
 
+Design 4:
+![Design 4](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/My%20Doc%20-%20915409.pdf%20-%20Google%20Chrome%2006-02-2021%2011.16.23%20AM%20(2).png)
+
