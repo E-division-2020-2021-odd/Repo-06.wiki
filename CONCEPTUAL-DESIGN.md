@@ -10,3 +10,9 @@
 Design 1 :
 
 ![Design 1](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/My%20Doc%20-%20545409.pdf%20-%20Google%20Chrome%2006-02-2021%2011.24.13%20AM%20(2).png)
+
+Design 2 :
+![Design 2](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/Design%202.pdf%20-%20Adobe%20Reader%2006-02-2021%2011.15.42%20AM%20(2).png)
+
+Design 3:
+
