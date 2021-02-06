@@ -1,5 +1,9 @@
 #  FUNCTION TREE:
-|---------|--------|--------|--------|--------|
+
+# MORPHOLOGICAL CHART:
+
+|Funtions|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
 |Display| LED | Smart notification |Mobile notification|Laptop notification|
 |Dispensing|Conveyor belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|Beep|
