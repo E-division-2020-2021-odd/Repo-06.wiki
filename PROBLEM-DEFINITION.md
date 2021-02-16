@@ -7,20 +7,20 @@ Client : Jyothi Ma'am
 
 ## Question and Answer 
 
-|Sl no. | Questions such as | Answers | This question helps the designer to |
+|Sl no. | Questions such as | Answers | Categorised as |
 |-------|-------------------|---------|-------------------------------------|
-|1| What should be dispensed ? | Bolts| Identify the function|
-|2| Should the machine be automatic ? | Yes | Identify the objective | 
-|3| What is the budget ? |4030/-| Identify the constraint|
-|4| Should the machine be portable or mounted ? | The machine should be portable | Identify the objective | 
-|5| What should be the size of the machine? | 1.5 * 1.5 * 2 feet | Identify the constraint|
-|6| What is the number of bolts to be dispensed at a time ? | 6 | Identify the constraint |
-|7| What should the machine display ? | No. of bolts dispensed and no. of bolts left| Identify the function|
-|8|What should the machine identify ? | Size of the bolts | Identify the function |
-|9| What are the different sizes of bolts to be dispensed ? | 2.5cm and 3.5 cm | Identify the function |
-|10| What should be the storage capacity ? | The machine should be able to store at least 50 bolts | Identify the objective | 
-|11| For how long the machine should work continuously ? | Minimum for 4 hours | Identify the objective |
-|12| Should the machine be user-friendly ? | Yes, the machine should be user friendly | Identify the objective |
+|1| What should be dispensed ? | Bolts|  Function|
+|2| Should the machine be automatic ? | Yes | Objective | 
+|3| What is the budget ? |4030/-| Constraint|
+|4| Should the machine be portable or mounted ? | The machine should be portable | Objective | 
+|5| What should be the size of the machine? | 1.5 * 1.5 * 2 feet | Constraint|
+|6| What is the number of bolts to be dispensed at a time ? | 6 | Constraint |
+|7| What should the machine display ? | No. of bolts dispensed and no. of bolts left| Function|
+|8|What should the machine identify ? | Size of the bolts | Function |
+|9| What are the different sizes of bolts to be dispensed ? | 2.5cm and 3.5 cm | Function |
+|10| What should be the storage capacity ? | The machine should be able to store at least 50 bolts | Objective | 
+|11| For how long the machine should work continuously ? | Minimum for 4 hours | Objective |
+|12| Should the machine be user-friendly ? | Yes, the machine should be user friendly | Objective |
 ## Basic Survey & Requirements:
 |Sl no. | Observation from surveys |Requirements|
 |-------|----------------------------|------------|
