@@ -6,10 +6,10 @@
 ## Design 2:
 ![2](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/2.png)
 ## Design 3:
-![design3](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/design%203.png)
+
 
 ## Design 4:
-
+![design 4](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/design%203.png)
 
 ## PUGH CHART
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
