@@ -13,7 +13,7 @@
 ## PUGH CHART
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Portable|6|+|++|Datum|--|
+|Portability|6|+|++|Datum|--|
 |Storage Capacity|8|-|++|Datum|+|
 |User friendly|7|+|-|Datum|++|
 |Safety|9|+|-|Datum|+|
@@ -31,12 +31,12 @@ The selected idea is Design 2
 ||User friendly|+7||
 ||Safety|+9|Since it has proper casing, it is safe to use|
 ||Cost|-5|Due to proper casing and conical storage which is costly|
-|2|Potability|+12|The materials used are light weight |
+|2|Portability|+12|The materials used are light weight |
 ||Storage Capacity|+16|Since it is spherical, can store more number of bolts and it is wide|
 ||User friendly|-7|Due to helical dispensing path it is bit complicated |
 ||Safety|-9|Without proper casing tp spherical storage, it is not that safer when compared to datum|
 ||Cost|+5| Usage of light weighed materials makes it less costly |
-|3|Poratability|-12|Since it is not compact and occupies larger space |
+|3|Portability|-12|Since it is not compact and occupies larger space |
 ||Storage Capacity|+8|Since thee storage is cuboidal in shape it has large storage space
 ||User friendly|+14|It is easy to use since it is having short dispensing path|
 ||Safety|+9|It has proper casing when compared to other designs|
