@@ -11,6 +11,6 @@
 |Dispensing|Conveyor belt |Bowl feeder|Helical dispensing track||
 |Indication|Buzzer|Sound|LED|Beep|
 |Sensing Bolt|Photoelectric sensor|IR sensor|Proximity sensor![proximity sensor](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/omron-proximity-sensor-250x250.jpg)||
-|Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal movement|
+|Bolt movement|Spirally arranged coil|Columns|Rotational motion|Horizontal movement![horizontal movement](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/horizontal%20movement.docx)|
 |Collecting|Spherical|Hemispherical|Conical|Cuboid box|
 
