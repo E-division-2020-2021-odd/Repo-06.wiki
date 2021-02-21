@@ -6,7 +6,7 @@
 ## Design 2:
 ![2](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/2.png)
 ## Design 3:
-
+![design3](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/design%203.png)
 
 ## Design 4:
 
