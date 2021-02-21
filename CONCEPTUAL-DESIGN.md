@@ -24,4 +24,4 @@
 
 |Deign no.|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
-|Portability|+6|It is compact hence it is easily portable compared to datum|
+|1|Portability|+6|It is compact hence it is easily portable compared to datum|
