@@ -1,6 +1,5 @@
 ## Design 1:
-![1](https://github.com/E-division-2020-2021-odd/Repo-06/commit/d578d641518f63180c29a8d2d5856e6912f59165)
-
+![design1](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/1.png)
 
 
 ## Design 2:
