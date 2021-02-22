@@ -21,6 +21,7 @@
 |+ve||22|33|0|31|
 |-ve||-13|-16|0|-17|
 |Total||9|17|0|14|
+
 The selected idea is Design 2
 
 ## Justifications
