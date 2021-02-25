@@ -29,7 +29,7 @@ The selected idea is Design 2
 |---------|---------|-----------|-------------|
 |1|Portability|+6|It is compact hence it is easily portable compared to datum|
 ||Storage Capacity|-8|Since it is small and conical which is having less surface area |
-||User friendly|+7||
+||User friendly|+7|Since it has simple dispensing mechanism it is user friendly|
 ||Safety|+9|Since it has proper casing, it is safe to use|
 ||Cost|-5|Due to proper casing and conical storage which is costly|
 |2|Portability|+12|The materials used are light weight |
