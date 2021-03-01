@@ -17,10 +17,12 @@ Client : Jyothi Ma'am
 |6| What is the number of bolts to be dispensed at a time ? | 6 | Constraint |
 |7| What should the machine display ? | No. of bolts dispensed and no. of bolts left| Function|
 |8|What should the machine identify ? | Size of the bolts | Function |
-|9| What are the different sizes of bolts to be dispensed ? | 2.5cm and 3.5 cm | Function |
+|9| What are the different sizes of bolts to be dispensed ? | 2.0cm and 3.0 cm | Function |
 |10| What should be the storage capacity ? | The machine should be able to store at least 50 bolts | Objective | 
 |11| For how long the machine should work continuously ? | Minimum for 4 hours | Objective |
 |12| Should the machine be user-friendly ? | Yes, the machine should be user friendly | Objective |
+|13|What should be the weight of bolts?|2 grams and 4grams|Constraint|
+|14|What should be the minimum weight of storing unit|200 gram each|Constraint| 
 ## Basic Survey & Requirements:
 |Sl no. | Observation from surveys |Requirements|
 |-------|----------------------------|------------|
@@ -55,9 +57,11 @@ Design a automatic dispensing machine to dispense bolts, should have a display w
 |-------|-----------|
 |1|The machine should be of size 1.5 * 1.5 * 2 feet|
 |2|The machine should dispense 6 bolts at a time|
-|3|The cost of machine should be less than 4030/-|    
+|3|The  weight of bolts should be 2 gram and 4 gram|
+|4|THe weight of storing unit should be 200 grams each|
+|5|The cost of machine should be less than 4030/-|
 ### Problem definition of version of constraints:
-Design an automatic dispensing machine of size 1.5 * 1.5 * 2 feet such that it can dispense 6 bolts at a time. The machine should be built within the budget 4030/-.
+Design an automatic dispensing machine of size 1.5 * 1.5 * 2 feet such that it can dispense 6 bolts at a time. The weight of the bolts should be 2 grams and 4 grams and storing unit should be 200 grams each. The machine should be built within the budget 4030/-. 
 
 ## Revise Problem Definition:
-Design a portable automatic bolts dispensing machine of size 1.5 * 1.5 * 2 feet such that it can store at least 50 bolts. The dispenser should dispense 6 bolts at a time. It must have a display which shows the number of bolts dispensed and number of bolts left. The machine should identify and then dispense the bolts of size 2.5cm and 3.5cm and should work minimum 4 hours continuously. The machine should be built within the budget 4030/- and should be  user-friendly.
+Design a portable automatic bolts dispensing machine of size 1.5 * 1.5 * 2 feet such that it can store at least 50 bolts. The dispenser should dispense 6 bolts at a time. It must have a display which shows the number of bolts dispensed and number of bolts left. The machine should identify and then dispense the bolts of size 2.5cm and 3.5cm and should work minimum 4 hours continuously. The weight of the bolts should be 2 grams and 4 grams and storing unit should be 200 grams each. The machine should be built within the budget 4030/- and should be  user-friendly.
