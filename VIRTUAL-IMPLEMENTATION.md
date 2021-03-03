@@ -3,7 +3,10 @@
 # Subsystem - Dispensing unit
 ## Circuit diagram
 ![dispensing unit cd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/dispensing%20unit%20cd.jpeg)
-
+## Flow Chart
+![fc dispensing unit](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/FC%20DISPENSE%20NEW.png)
 # Subsystem - Indication unit
 ## Circuit diagram
 ![indication unit cd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/indication%20unit%20cd.jpeg)
+## Flow Chart
+![fc indicate unit](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/FC%20INDICATE%20NEW.png)
