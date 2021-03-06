@@ -1,5 +1,5 @@
 # Overall circuit diagram
-
+![overall circuit](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(22).png)
 # Overall Flow Chart
 ![fc overall](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/fc%20overall%201st%20new.png)
 ![fc overall 2nd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/fc%20overall%202nd%20new.png)
