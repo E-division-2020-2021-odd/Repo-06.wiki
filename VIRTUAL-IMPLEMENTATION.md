@@ -7,7 +7,7 @@
 ## Circuit diagram
 
 ## Flow Chart
-![fc dispensing unit](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/FC%20DISPENSE%20NEW.png)
+![FC DISPENSING](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20DISPENSING.png)
 # Subsystem - Indication unit
 ## Circuit diagram
 ![indication unit cd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/indication%20unit%20cd.jpeg)
