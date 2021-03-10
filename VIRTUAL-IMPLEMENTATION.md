@@ -1,7 +1,7 @@
 # Overall circuit diagram
 
 # Overall Flow Chart
-![fc overall](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/fc%20overall%201st%20new.png)
+![OVERALL 1 FC](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20OVERALL%201.png)
 ![fc overall 2nd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/fc%20overall%202nd%20new.png)
 # Subsystem - Dispensing unit
 ## Circuit diagram
@@ -12,7 +12,7 @@
 ## Circuit diagram
 ![indication unit cd](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/indication%20unit%20cd.jpeg)
 ## Flow Chart
-![fc indicate unit](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/FC%20INDICATE%20NEW.png)
+![FC INDICATION](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20INDICATION.png)
 # Subsystem - Display unit
 ## Flow Chart
-![fc display](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/FC%20DISPLAY%20NEW.png)
+![FC DISPLAY](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20DISPLAY.png)
