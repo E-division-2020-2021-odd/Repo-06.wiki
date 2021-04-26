@@ -1,6 +1,6 @@
-# Overall circuit diagram
+# Circuit diagram
 
-# Overall Flow Chart
+# Flow Chart
 ![OVERALL 1 FC](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20OVERALL%201.png)
 ![FC OVERALL 2](https://github.com/E-division-2020-2021-odd/Repo-06/blob/main/A%20OVERALL%202.png)
 # Subsystem - Dispensing unit
