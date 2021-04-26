@@ -4,7 +4,7 @@
 |01|Foam sheet|40*30cm|1|
 |||thick=10mm||
 |02|Square pipe|30cm|4|
-||| 1/4*1/4||
+||| 1/4 * 1/4||
 |03|L-clamp|2"|4|
 |||1"|14|
 |04|Stud|15cm(d=8mm)|4|
