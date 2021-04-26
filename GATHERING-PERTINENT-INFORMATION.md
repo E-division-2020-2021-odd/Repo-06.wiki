@@ -42,8 +42,8 @@ fig:[2]
 | Sl no | Electric components used | Sl no | Mechanical components used |
 |-------|--------------------------|-------|----------------------------|
 |1|Arduino mega 2560 |1|DC motor |
-|2|Toy servo SG90|3|Servo motor|
-|3|2 Channel relay module|
+|2|Toy servo SG90|2|Servo motor|
+|3|2 Channel relay module|3|Wire Stipper|
 |4|Breadboard|
 
 
