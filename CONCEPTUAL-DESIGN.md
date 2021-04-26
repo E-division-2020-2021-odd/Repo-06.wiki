@@ -13,14 +13,14 @@
 ## PUGH CHART
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Portability|6|+|++|Datum|--|
-|Storage Capacity|8|-|++|Datum|+|
-|User friendly|7|+|-|Datum|++|
-|Safety|9|+|-|Datum|+|
-|Cost|5|-|+|Datum|-|
-|+ve||22|33|0|31|
-|-ve||-13|-16|0|-17|
-|Total||9|17|0|14|
+|Portability|6|+|Datum|++|--|
+|Storage Capacity|8|-|Datum|++|+|
+|User friendly|7|+|Datum|-|++|
+|Safety|9|+|Datum|-|+|
+|Cost|5|-|Datum|+|-|
+|+ve||22|0|33|31|
+|-ve||-13|0|-16|-17|
+|Total||9|0|17|14|
 
 The selected idea is Design 2
 
@@ -32,12 +32,12 @@ The selected idea is Design 2
 ||User friendly|+7|Since it has simple dispensing mechanism it is user friendly|
 ||Safety|+9|Since it has proper casing, it is safe to use|
 ||Cost|-5|Due to proper casing and conical storage which is costly|
-|2|Portability|+12|The materials used are light weight |
+|3|Portability|+12|The materials used are light weight |
 ||Storage Capacity|+16|Since it is spherical, can store more number of bolts and it is wide|
 ||User friendly|-7|Due to helical dispensing path it is bit complicated |
 ||Safety|-9|Without proper casing tp spherical storage, it is not that safer when compared to datum|
 ||Cost|+5| Usage of light weighed materials makes it less costly |
-|3|Portability|-12|Since it is not compact and occupies larger space |
+|4|Portability|-12|Since it is not compact and occupies larger space |
 ||Storage Capacity|+8|Since thee storage is cuboidal in shape it has large storage space
 ||User friendly|+14|It is easy to use since it is having short dispensing path|
 ||Safety|+9|It has proper casing when compared to other designs|
