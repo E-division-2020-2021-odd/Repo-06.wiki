@@ -42,10 +42,10 @@ fig:[2]
 | Sl no | Electric components used | Sl no | Mechanical components used |
 |-------|--------------------------|-------|----------------------------|
 |1|Arduino mega 2560 |1|DC motor |
-|  |               |2|Toy servo SG90|
+|2|Stepper motor driver module |2|Toy servo SG90|
 |3|2 Channel relay module|3|Servo motor|
-4|Breadboard|4|Wire stipper |
-|5|Stepper motor driver module|
+|4|Breadboard|4|Wire stipper |
+
 
 ### Cost estimation for the project 
 
